@@ -1,0 +1,25 @@
+# Sanal ortam / virtualenv
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Editör / editor
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# reports/ ve artifacts/ BİLEREK yok sayılmıyor: bu projede ölçüm sonuçları ve
+# grafikler kanıtın kendisidir ve dokümanlar onları alıntılar. Çalıştırmadan
+# okunabilmeleri gerekir.
+# reports/ and artifacts/ are deliberately NOT ignored: in this project the
+# measurements and plots are the evidence, and the documents quote them. A
+# reader must be able to see them without running anything.

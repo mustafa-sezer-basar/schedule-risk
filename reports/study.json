@@ -1,0 +1,225 @@
+{
+  "iterations": 40000,
+  "validation": {
+    "deterministic": 105.16666666666666,
+    "simulated_mean": 105.16666666666669,
+    "simulated_spread": 2.842170943040401e-14,
+    "matches": true
+  },
+  "merge_bias": [
+    {
+      "paths": 1,
+      "deterministic": 23.3333,
+      "mean": 23.3674,
+      "p50": 22.5856,
+      "p80": 29.6873,
+      "bias": 0.0341,
+      "probability_of_deterministic": 0.5375
+    },
+    {
+      "paths": 2,
+      "deterministic": 23.3333,
+      "mean": 27.4345,
+      "p50": 27.0968,
+      "p80": 33.1599,
+      "bias": 4.1012,
+      "probability_of_deterministic": 0.2896
+    },
+    {
+      "paths": 3,
+      "deterministic": 23.3333,
+      "mean": 29.6212,
+      "p50": 29.4891,
+      "p80": 34.859,
+      "bias": 6.2878,
+      "probability_of_deterministic": 0.1568
+    },
+    {
+      "paths": 4,
+      "deterministic": 23.3333,
+      "mean": 31.0941,
+      "p50": 30.9715,
+      "p80": 36.0423,
+      "bias": 7.7607,
+      "probability_of_deterministic": 0.0854
+    },
+    {
+      "paths": 6,
+      "deterministic": 23.3333,
+      "mean": 33.0185,
+      "p50": 32.9464,
+      "p80": 37.436,
+      "bias": 9.6851,
+      "probability_of_deterministic": 0.0251
+    },
+    {
+      "paths": 8,
+      "deterministic": 23.3333,
+      "mean": 34.2804,
+      "p50": 34.2376,
+      "p80": 38.3638,
+      "bias": 10.9471,
+      "probability_of_deterministic": 0.0069
+    },
+    {
+      "paths": 12,
+      "deterministic": 23.3333,
+      "mean": 35.9163,
+      "p50": 35.8961,
+      "p80": 39.5802,
+      "bias": 12.583,
+      "probability_of_deterministic": 0.0007
+    }
+  ],
+  "dependence": [
+    {
+      "correlation": 0.0,
+      "mean": 109.5827,
+      "p50": 109.1729,
+      "p80": 117.8123,
+      "p95": 126.3114,
+      "bias": 4.416,
+      "probability_of_deterministic": 0.3399
+    },
+    {
+      "correlation": 0.2,
+      "mean": 108.9319,
+      "p50": 108.2714,
+      "p80": 121.8426,
+      "p95": 134.9809,
+      "bias": 3.7653,
+      "probability_of_deterministic": 0.4183
+    },
+    {
+      "correlation": 0.4,
+      "mean": 108.2205,
+      "p50": 107.1634,
+      "p80": 124.6273,
+      "p95": 141.5788,
+      "bias": 3.0538,
+      "probability_of_deterministic": 0.4605
+    },
+    {
+      "correlation": 0.6,
+      "mean": 107.4191,
+      "p50": 105.887,
+      "p80": 126.8087,
+      "p95": 147.0631,
+      "bias": 2.2524,
+      "probability_of_deterministic": 0.4881
+    },
+    {
+      "correlation": 0.8,
+      "mean": 106.4748,
+      "p50": 104.2121,
+      "p80": 128.4124,
+      "p95": 151.5126,
+      "bias": 1.3081,
+      "probability_of_deterministic": 0.5133
+    }
+  ],
+  "interventions": {
+    "prediction": "The three targeting rules will disagree about which activity to improve, and the rule based on duration-finish correlation will save the most P80 days, because the highest-variance activity sits just off the deterministic critical path.",
+    "baseline_p80": 117.81,
+    "baseline_p50": 109.17,
+    "targets": {
+      "critical_path": "custom_dev",
+      "criticality": "uat",
+      "sensitivity": "uat"
+    },
+    "distinct_targets": 2,
+    "results": [
+      {
+        "rule": "critical_path",
+        "target": "custom_dev",
+        "intervention": "shorten",
+        "p80": 114.951,
+        "p80_saved": 2.8612,
+        "p50_saved": 2.4329,
+        "mean_saved": 2.3926
+      },
+      {
+        "rule": "critical_path",
+        "target": "custom_dev",
+        "intervention": "stabilise",
+        "p80": 117.1106,
+        "p80_saved": 0.7017,
+        "p50_saved": 0.3038,
+        "mean_saved": 0.3488
+      },
+      {
+        "rule": "criticality",
+        "target": "uat",
+        "intervention": "shorten",
+        "p80": 114.4389,
+        "p80_saved": 3.3734,
+        "p50_saved": 3.1505,
+        "mean_saved": 3.135
+      },
+      {
+        "rule": "criticality",
+        "target": "uat",
+        "intervention": "stabilise",
+        "p80": 117.5722,
+        "p80_saved": 0.2401,
+        "p50_saved": 0.0171,
+        "mean_saved": 0.0016
+      },
+      {
+        "rule": "sensitivity",
+        "target": "uat",
+        "intervention": "shorten",
+        "p80": 114.4389,
+        "p80_saved": 3.3734,
+        "p50_saved": 3.1505,
+        "mean_saved": 3.135
+      },
+      {
+        "rule": "sensitivity",
+        "target": "uat",
+        "intervention": "stabilise",
+        "p80": 117.5722,
+        "p80_saved": 0.2401,
+        "p50_saved": 0.0171,
+        "mean_saved": 0.0016
+      }
+    ]
+  },
+  "seed_stability": [
+    {
+      "seed": 11,
+      "p50": 109.1533,
+      "p80": 117.6714,
+      "probability_of_deterministic": 0.3419,
+      "top_sensitivity": "uat"
+    },
+    {
+      "seed": 23,
+      "p50": 109.0963,
+      "p80": 117.6401,
+      "probability_of_deterministic": 0.3431,
+      "top_sensitivity": "uat"
+    },
+    {
+      "seed": 37,
+      "p50": 109.0932,
+      "p80": 117.5245,
+      "probability_of_deterministic": 0.3444,
+      "top_sensitivity": "uat"
+    },
+    {
+      "seed": 53,
+      "p50": 109.1238,
+      "p80": 117.7022,
+      "probability_of_deterministic": 0.3453,
+      "top_sensitivity": "uat"
+    },
+    {
+      "seed": 71,
+      "p50": 109.1251,
+      "p80": 117.7617,
+      "probability_of_deterministic": 0.342,
+      "top_sensitivity": "uat"
+    }
+  ]
+}

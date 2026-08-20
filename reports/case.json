@@ -1,0 +1,341 @@
+{
+  "iterations": 40000,
+  "seed": 20260819,
+  "activities": [
+    {
+      "key": "charter",
+      "name": "Project charter and scope",
+      "stream": "core",
+      "optimistic": 3,
+      "likely": 5,
+      "pessimistic": 10,
+      "mean": 5.5,
+      "spread": 1.167,
+      "on_critical_path": true,
+      "criticality": 1.0,
+      "sensitivity": 0.134
+    },
+    {
+      "key": "infra_spec",
+      "name": "Environment sizing",
+      "stream": "infra",
+      "optimistic": 3,
+      "likely": 5,
+      "pessimistic": 9,
+      "mean": 5.333,
+      "spread": 1.0,
+      "on_critical_path": false,
+      "criticality": 0.0,
+      "sensitivity": 0.0046
+    },
+    {
+      "key": "team",
+      "name": "Team onboarding",
+      "stream": "core",
+      "optimistic": 2,
+      "likely": 4,
+      "pessimistic": 9,
+      "mean": 4.5,
+      "spread": 1.167,
+      "on_critical_path": true,
+      "criticality": 1.0,
+      "sensitivity": 0.1316
+    },
+    {
+      "key": "data_audit",
+      "name": "Legacy data audit",
+      "stream": "data",
+      "optimistic": 5,
+      "likely": 10,
+      "pessimistic": 25,
+      "mean": 11.667,
+      "spread": 3.333,
+      "on_critical_path": false,
+      "criticality": 0.3679,
+      "sensitivity": 0.1373
+    },
+    {
+      "key": "infra_build",
+      "name": "Environment build",
+      "stream": "infra",
+      "optimistic": 5,
+      "likely": 9,
+      "pessimistic": 20,
+      "mean": 10.167,
+      "spread": 2.5,
+      "on_critical_path": false,
+      "criticality": 0.0,
+      "sensitivity": 0.0043
+    },
+    {
+      "key": "process_design",
+      "name": "To-be process design",
+      "stream": "build",
+      "optimistic": 8,
+      "likely": 14,
+      "pessimistic": 24,
+      "mean": 14.667,
+      "spread": 2.667,
+      "on_critical_path": true,
+      "criticality": 0.6321,
+      "sensitivity": 0.1874
+    },
+    {
+      "key": "config",
+      "name": "System configuration",
+      "stream": "build",
+      "optimistic": 10,
+      "likely": 18,
+      "pessimistic": 32,
+      "mean": 19.0,
+      "spread": 3.667,
+      "on_critical_path": false,
+      "criticality": 0.1263,
+      "sensitivity": 0.0512
+    },
+    {
+      "key": "custom_dev",
+      "name": "Custom development",
+      "stream": "build",
+      "optimistic": 12,
+      "likely": 22,
+      "pessimistic": 50,
+      "mean": 25.0,
+      "spread": 6.333,
+      "on_critical_path": true,
+      "criticality": 0.5058,
+      "sensitivity": 0.3837
+    },
+    {
+      "key": "data_map",
+      "name": "Field mapping",
+      "stream": "data",
+      "optimistic": 5,
+      "likely": 8,
+      "pessimistic": 15,
+      "mean": 8.667,
+      "spread": 1.667,
+      "on_critical_path": false,
+      "criticality": 0.3679,
+      "sensitivity": 0.0648
+    },
+    {
+      "key": "security_review",
+      "name": "Security review",
+      "stream": "infra",
+      "optimistic": 3,
+      "likely": 6,
+      "pessimistic": 14,
+      "mean": 6.833,
+      "spread": 1.833,
+      "on_critical_path": false,
+      "criticality": 0.0,
+      "sensitivity": -0.0026
+    },
+    {
+      "key": "training_plan",
+      "name": "Training plan",
+      "stream": "change",
+      "optimistic": 3,
+      "likely": 6,
+      "pessimistic": 12,
+      "mean": 6.5,
+      "spread": 1.5,
+      "on_critical_path": false,
+      "criticality": 0.0,
+      "sensitivity": 0.0064
+    },
+    {
+      "key": "data_clean",
+      "name": "Data cleansing",
+      "stream": "data",
+      "optimistic": 10,
+      "likely": 20,
+      "pessimistic": 60,
+      "mean": 25.0,
+      "spread": 8.333,
+      "on_critical_path": false,
+      "criticality": 0.3679,
+      "sensitivity": 0.3503
+    },
+    {
+      "key": "integration",
+      "name": "Interface build",
+      "stream": "build",
+      "optimistic": 8,
+      "likely": 15,
+      "pessimistic": 35,
+      "mean": 17.167,
+      "spread": 4.5,
+      "on_critical_path": true,
+      "criticality": 0.6321,
+      "sensitivity": 0.3173
+    },
+    {
+      "key": "materials",
+      "name": "Training materials",
+      "stream": "change",
+      "optimistic": 5,
+      "likely": 9,
+      "pessimistic": 18,
+      "mean": 9.833,
+      "spread": 2.167,
+      "on_critical_path": false,
+      "criticality": 0.0,
+      "sensitivity": -0.0027
+    },
+    {
+      "key": "data_load",
+      "name": "Trial load and reconcile",
+      "stream": "data",
+      "optimistic": 4,
+      "likely": 7,
+      "pessimistic": 18,
+      "mean": 8.333,
+      "spread": 2.333,
+      "on_critical_path": false,
+      "criticality": 0.3679,
+      "sensitivity": 0.0851
+    },
+    {
+      "key": "train_users",
+      "name": "User training",
+      "stream": "change",
+      "optimistic": 5,
+      "likely": 8,
+      "pessimistic": 15,
+      "mean": 8.667,
+      "spread": 1.667,
+      "on_critical_path": false,
+      "criticality": 0.0,
+      "sensitivity": -0.0061
+    },
+    {
+      "key": "sit",
+      "name": "System integration test",
+      "stream": "core",
+      "optimistic": 6,
+      "likely": 10,
+      "pessimistic": 22,
+      "mean": 11.333,
+      "spread": 2.667,
+      "on_critical_path": true,
+      "criticality": 1.0,
+      "sensitivity": 0.2793
+    },
+    {
+      "key": "uat",
+      "name": "User acceptance test",
+      "stream": "core",
+      "optimistic": 8,
+      "likely": 14,
+      "pessimistic": 30,
+      "mean": 15.667,
+      "spread": 3.667,
+      "on_critical_path": true,
+      "criticality": 1.0,
+      "sensitivity": 0.3951
+    },
+    {
+      "key": "cutover_plan",
+      "name": "Cutover plan and rehearsal",
+      "stream": "core",
+      "optimistic": 4,
+      "likely": 7,
+      "pessimistic": 15,
+      "mean": 7.833,
+      "spread": 1.833,
+      "on_critical_path": true,
+      "criticality": 1.0,
+      "sensitivity": 0.1886
+    },
+    {
+      "key": "golive",
+      "name": "Go-live",
+      "stream": "core",
+      "optimistic": 2,
+      "likely": 3,
+      "pessimistic": 7,
+      "mean": 3.5,
+      "spread": 0.833,
+      "on_critical_path": true,
+      "criticality": 1.0,
+      "sensitivity": 0.0849
+    }
+  ],
+  "critical_path": [
+    "charter",
+    "team",
+    "process_design",
+    "custom_dev",
+    "integration",
+    "sit",
+    "uat",
+    "cutover_plan",
+    "golive"
+  ],
+  "deterministic_finish": 105.17,
+  "finish": {
+    "mean": 109.58,
+    "sd": 9.76,
+    "p10": 97.26,
+    "p50": 109.17,
+    "p80": 117.81,
+    "p95": 126.31
+  },
+  "probability_of_deterministic": 0.3399,
+  "bias": 4.42,
+  "top_criticality": [
+    [
+      "charter",
+      1.0
+    ],
+    [
+      "team",
+      1.0
+    ],
+    [
+      "uat",
+      1.0
+    ],
+    [
+      "sit",
+      1.0
+    ],
+    [
+      "golive",
+      1.0
+    ]
+  ],
+  "top_sensitivity": [
+    [
+      "uat",
+      0.3951
+    ],
+    [
+      "custom_dev",
+      0.3837
+    ],
+    [
+      "data_clean",
+      0.3503
+    ],
+    [
+      "integration",
+      0.3173
+    ],
+    [
+      "sit",
+      0.2793
+    ]
+  ],
+  "disagreement": {
+    "most_sensitive": "uat",
+    "most_sensitive_on_critical_path": true,
+    "most_critical": "charter",
+    "most_critical_on_critical_path": true,
+    "critical_path_length": 9,
+    "activities_ever_critical": 14,
+    "criticality_saturated": 6
+  }
+}
