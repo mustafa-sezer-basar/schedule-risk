@@ -13,7 +13,7 @@ stops the site from rendering half-Turkish English pages.
 
 Usage:
 
-    python tools/localize.py src/churn/economics.py --lang en
+    python tools/localize.py src/schedrisk/config.py --lang en
 
 TR:
 
@@ -144,15 +144,15 @@ def _localize_docstring(lines: list[str], lang: str) -> list[str]:
 def _docstring_ranges(text: str) -> dict[int, int]:
     """First line -> last line of every bare string statement in the file.
 
-    Attribute docstrings count. In `churn.config` the economics parameters are
-    documented that way, and those strings are comments in every sense that
+    Attribute docstrings count. A module that documents a parameter with a bare
+    string placed after the assignment is writing a comment in every sense that
     matters here.
 
     TR: Dosyadaki her çıplak dize ifadesinin ilk satırı -> son satırı.
 
-    Öznitelik docstring'leri de sayılır. `churn.config` içinde ekonomi
-    parametreleri bu şekilde belgeleniyor ve o dizeler, burada önemli olan her
-    anlamda birer yorumdur.
+    Öznitelik docstring'leri de sayılır. Bir parametreyi atamanın ardına konan
+    çıplak bir dizeyle belgeleyen modül, burada önemli olan her anlamda yorum
+    yazmış olur.
     """
     ranges: dict[int, int] = {}
     for node in ast.walk(ast.parse(text)):
